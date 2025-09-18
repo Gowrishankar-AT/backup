@@ -1,0 +1,45 @@
+1.Connect the RDC(Remote Desktop Connection)
+  - Enter the Ip (54.243.74.251)
+  - Click on connect
+  - The Identity of the remote computer POP up Click the yes button.
+2.Linux Login
+   - UserName = Ubuntu
+   - Password = zeit@123#
+3.To Run the Script
+    - Navigate to the filemanager.
+    -Select the "Script" folder
+    -Right click on the "ZeitBlastFinal-master" file 
+    -Click the "Open Terminal Here" option
+4.To Run the Entire Test
+    -use this command "mvn clean test" 
+    - to Terminate or Cancel the test use "ctrl C"
+5.To Run Specific Test
+    - mvn clean test -Dcucumber.filter.tags="enter the tag name"   
+6. Specific Tag Names
+    mvn clean test -Dcucumber.filter.tags="@AgentLogin"
+    mvn clean test -Dcucumber.filter.tags="@20k_exceldata"
+    mvn clean test -Dcucumber.filter.tags="@30k_XLXdata"
+    mvn clean test -Dcucumber.filter.tags="@50k_CSVdata"
+    mvn clean test -Dcucumber.filter.tags="@Withoutcallforwardingnumber"
+    mvn clean test -Dcucumber.filter.tags="@SameCallForwardingNumber"
+    mvn clean test -Dcucumber.filter.tags="@CreateMultipleMarkets"
+    mvn clean test -Dcucumber.filter.tags="@createcampaign"
+    mvn clean test -Dcucumber.filter.tags="@assigncampaign"
+    mvn clean test -Dcucumber.filter.tags="@CreateIntialMessageTemplate"
+    mvn clean test -Dcucumber.filter.tags="@createandsendquickreply" 
+    mvn clean test -Dcucumber.filter.tags="@createquickreplytemplate"    
+    mvn clean test -Dcucumber.filter.tags="@createfollowupmessagetemplate"
+    mvn clean test -Dcucumber.filter.tags="@Createcampaignonofficetimeout"
+    mvn clean test -Dcucumber.filter.tags="@inboxpagevalidation"
+    mvn clean test -Dcucumber.filter.tags="@DeliverabilityAndResponseStatus"
+    mvn clean test -Dcucumber.filter.tags="@todaymessagesendcount"
+    mvn clean test -Dcucumber.filter.tags="@sendquickreply"
+    mvn clean test -Dcucumber.filter.tags="@cronJob01_03"
+    mvn clean test -Dcucumber.filter.tags="@CreateFollowUpCampaign"
+    mvn clean test -Dcucumber.filter.tags="@RunFollowUpCampaign"
+    mvn clean test -Dcucumber.filter.tags="@responsenoshufflevalidation"
+    mvn clean test -Dcucumber.filter.tags="@createdrip"
+    mvn clean test -Dcucumber.filter.tags="@assigndrip"
+    mvn clean test -Dcucumber.filter.tags="@leadrespondtodripmessage"
+    mvn clean test -Dcucumber.filter.tags="@expiretagvalidation"
+    mvn clean test -Dcucumber.filter.tags="@normalconversation"

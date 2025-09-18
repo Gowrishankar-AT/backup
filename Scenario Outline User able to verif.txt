@@ -1,0 +1,17 @@
+Scenario Outline: User able to verify the auto-populated fields
+    Given the AO approves the record
+    And the following fields are auto-populated:
+        | sentence_commencement_date | <sentence_commencement_date> |
+        | Investigation_conducted    | <Investigation_conducted>    |
+        | Expired_date               | <Expired_date>               |
+    When the user checks the request body
+    Then the user should see the required fields populated with the correct data
+    And the user verifies that all fields are correct and present
+
+Examples:
+    | sentence_commencement_date | Investigation_conducted | Expired_date |
+    | 2024-01-01                 | 2024-02-01             | 2025-01-01   |
+    | 2024-05-15                 | 2024-06-01             | 2026-05-15   |
+    | 2023-12-31                 | 2024-01-01             | 2025-12-31   |
+    | 2025-01-01                 | 2025-02-01             | 2027-01-01   |
+    | 2024-06-10                 | 2024-07-15             | 2027-06-10   |

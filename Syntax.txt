@@ -1,0 +1,40 @@
+Syntax
+
+
+X path////////////////////////                                    Pageload ///////////////////////////////
+
+//input[text()=""]                                                 driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
+//input[contains(text(),'login')]
+//input[@id='login']
+
+Rest Assuered ///////////////////                                      Timeout /////////////////////////////
+
+JSONObject request = new JSONObject();                                   WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+request.put("name", "John");                                             wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("elementId")));
+request.put("age", 30);
+
+given()
+  .header("Content-Type", "application/json")                           Screenshot ///////////////////////////////////////////
+  .body(request.toString())             
+when()                                                                         File src = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+  .post()                                                                      FileUtils.copyFile(src, new File("path/to/screenshot.png"));
+
+Map /////////////////////
+
+ String[] names = {"A", "B", "A", "C", "B"};
+        HashMap<String,Integer> map = new HashMap<>();
+        for(String name:names){
+       map.put(name, map.getOrDefault(name,0)+1);
+       
+        }
+        for (Map.Entry<String, Integer> entry : map.entrySet()) {
+    System.out.println(entry.getKey() + ": " + entry.getValue());
+}
+
+properties/////////////////////
+
+Properties prop = new Properties();
+FileInputStream fis = new FileInputStream("config.properties");
+prop.load(fis);
+String url = prop.getProperty("url");
+

@@ -1,0 +1,26 @@
+Self Intro
+
+Hi  Sindhuja, I’m Gowrishankar, and I have **5 years of professional experience** in the software industry — starting with **1 year in development**, followed by **4 years focused on Quality Assurance**, both in automation and functional testing.
+
+My initial year in development gave me a strong foundation in coding principles, debugging, and understanding application architecture, which later helped me write more effective and maintainable automation scripts as a QA engineer.
+
+Over the last 4 years, I’ve specialized in **QA Automation**, primarily using **Selenium WebDriver with Java**. I’ve designed and maintained robust **hybrid and data-driven frameworks** using **TestNG**,Cucumber and **Maven**, supporting scalable and modular test automation.
+
+I’ve also worked extensively on **API testing using REST Assured**, validating backend services with JSON/XML payloads, status codes, and schema validations.
+
+On the CI/CD side, I’ve used **Jenkins**, **GitHub Actions**, and **GitLab pipelines** to automate test execution as part of the build and release cycles. These tools have helped ensure quick feedback and stable integrations in Agile environments.
+
+In terms of **functional testing**, I’m involved in the full QA lifecycle — from analyzing requirements and creating test scenarios, to executing manual tests, tracking defects, and retesting. I’ve worked closely with developers, product owners, and BAs to ensure quality from the early stages of development.
+
+For task and defect management, I’ve been actively using **Jira**, and for documentation and knowledge sharing, I rely on **Confluence** and **Infinity**. These tools help maintain transparency and streamline QA processes in Agile teams.
+
+In recent projects, I’ve also gained experience in **JavaScript-based automation**, particularly using **Playwright** for end-to-end UI testing. Playwright has been especially effective for testing modern, dynamic web apps with better performance and cross-browser support.
+
+I’m comfortable with **version control systems** like **GitHub** and **GitLab**, handling branching strategies, code reviews, and pull requests as part of collaborative development and testing workflows.
+
+I’ve consistently worked in **Agile/Scrum teams**, actively participating in sprint planning, stand-ups, reviews, and retrospectives. I take ownership of test planning, execution, and defect management, and I’m always looking for ways to improve test coverage and efficiency.
+
+To summarize, I bring a mix of development insight and QA expertise, with a strong grip on both **functional and automation testing**, and hands-on experience with modern tools and frameworks. My goal is always to contribute to delivering high-quality software that meets business needs and user expectations.
+
+Thank you!
+

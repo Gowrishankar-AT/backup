@@ -1,0 +1,159 @@
+📘 Appium + Selenium + Java – Complete Handy Revision Note
+🔧 1. Setup Essentials
+Same as before (JDK, Appium Server, Android Studio, Xcode, Maven dependencies)
+
+🚀 2. Driver Setup (Quick Recap)
+Android:
+java
+Copy
+Edit
+DesiredCapabilities caps = new DesiredCapabilities();
+caps.setCapability("platformName", "Android");
+caps.setCapability("deviceName", "emulator-5554");
+caps.setCapability("appPackage", "com.example.app");
+caps.setCapability("appActivity", "com.example.app.MainActivity");
+caps.setCapability("automationName", "UiAutomator2");
+
+AppiumDriver driver = new AndroidDriver(new URL("http://localhost:4723/wd/hub"), caps);
+iOS:
+java
+Copy
+Edit
+DesiredCapabilities caps = new DesiredCapabilities();
+caps.setCapability("platformName", "iOS");
+caps.setCapability("platformVersion", "16.0");
+caps.setCapability("deviceName", "iPhone 14");
+caps.setCapability("bundleId", "com.example.iosApp");
+caps.setCapability("automationName", "XCUITest");
+
+AppiumDriver driver = new IOSDriver(new URL("http://localhost:4723/wd/hub"), caps);
+📍 3. Locator Strategies in Appium
+Strategy	Syntax (Java)	Example
+ID	By.id("id")	driver.findElement(By.id("com.example:id/btn_login"));
+XPath	By.xpath("//tag[@attr='value']")	driver.findElement(By.xpath("//android.widget.TextView[@text='Login']"));
+Class Name	By.className("className")	driver.findElement(By.className("android.widget.Button"));
+Accessibility ID	MobileBy.AccessibilityId("value")	driver.findElement(MobileBy.AccessibilityId("Login"));
+Android UIAutomator	MobileBy.AndroidUIAutomator("new UiSelector().text(\"OK\")")	driver.findElement(MobileBy.AndroidUIAutomator("new UiSelector().text(\"Submit\")"));
+iOS Predicate	MobileBy.iOSNsPredicateString("label == 'Login'")	driver.findElement(MobileBy.iOSNsPredicateString("label == 'Submit'"));
+iOS Class Chain	MobileBy.iOSClassChain("**/XCUIElementTypeButton")	driver.findElement(MobileBy.iOSClassChain("**/XCUIElementTypeButton"));
+
+✋ 4. Gesture Actions
+🔹 Tap
+java
+Copy
+Edit
+new TouchAction<>(driver)
+    .tap(PointOption.point(200, 300))
+    .perform();
+🔹 Long Press
+java
+Copy
+Edit
+new TouchAction<>(driver)
+    .longPress(LongPressOptions.longPressOptions()
+        .withPosition(PointOption.point(250, 500))
+        .withDuration(Duration.ofSeconds(2)))
+    .release()
+    .perform();
+🔹 Swipe (Custom)
+java
+Copy
+Edit
+Dimension size = driver.manage().window().getSize();
+int startX = (int) (size.width * 0.8);
+int endX = (int) (size.width * 0.2);
+int startY = size.height / 2;
+
+new TouchAction<>(driver)
+    .press(PointOption.point(startX, startY))
+    .waitAction(WaitOptions.waitOptions(Duration.ofMillis(1000)))
+    .moveTo(PointOption.point(endX, startY))
+    .release()
+    .perform();
+🔹 Scroll (Android Only)
+java
+Copy
+Edit
+driver.findElement(MobileBy.AndroidUIAutomator(
+    "new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"Submit\"))"));
+🔹 Drag and Drop
+java
+Copy
+Edit
+MobileElement source = driver.findElement(By.id("drag_source"));
+MobileElement target = driver.findElement(By.id("drop_target"));
+
+new TouchAction<>(driver)
+    .longPress(ElementOption.element(source))
+    .moveTo(ElementOption.element(target))
+    .release()
+    .perform();
+🔹 Pinch (Zoom Out)
+java
+Copy
+Edit
+JavascriptExecutor js = (JavascriptExecutor) driver;
+HashMap<String, Object> pinch = new HashMap<>();
+pinch.put("scale", 0.5);
+pinch.put("velocity", -1.0);
+pinch.put("element", driver.findElement(By.id("map_element")).getId());
+js.executeScript("mobile: pinch", pinch);
+🔹 Zoom (Zoom In)
+java
+Copy
+Edit
+HashMap<String, Object> zoom = new HashMap<>();
+zoom.put("scale", 1.5);
+zoom.put("velocity", 1.0);
+zoom.put("element", driver.findElement(By.id("map_element")).getId());
+js.executeScript("mobile: pinch", zoom);
+⏳ 5. Wait Strategies
+java
+Copy
+Edit
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("element_id")));
+🧪 6. Sample Test Case (Login Scenario)
+java
+Copy
+Edit
+@Test
+public void loginTest() {
+    driver.findElement(By.id("username")).sendKeys("testuser");
+    driver.findElement(By.id("password")).sendKeys("password123");
+    driver.findElement(MobileBy.AccessibilityId("loginButton")).click();
+    
+    String welcomeText = driver.findElement(By.id("welcomeText")).getText();
+    Assert.assertEquals(welcomeText, "Welcome testuser");
+}
+📦 7. Page Object Model (Quick Recap)
+java
+Copy
+Edit
+public class LoginPage {
+    AppiumDriver driver;
+
+    @FindBy(id = "username") WebElement user;
+    @FindBy(id = "password") WebElement pass;
+    @FindBy(id = "loginBtn") WebElement loginBtn;
+
+    public LoginPage(AppiumDriver driver) {
+        this.driver = driver;
+        PageFactory.initElements(new AppiumFieldDecorator(driver), this);
+    }
+
+    public void login(String u, String p) {
+        user.sendKeys(u);
+        pass.sendKeys(p);
+        loginBtn.click();
+    }
+}
+🧰 8. Useful Commands
+Command	Purpose
+driver.quit();	Close the session
+driver.resetApp();	Reset the app
+driver.installApp(path);	Install a new app
+driver.removeApp(bundleId);	Uninstall the app
+driver.runAppInBackground(Duration.ofSeconds(5));	Background app for 5s
+driver.hideKeyboard();	Hide on-screen keyboard
+

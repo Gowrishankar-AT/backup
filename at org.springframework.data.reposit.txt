@@ -1,0 +1,872 @@
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+        at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+        at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:135)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.repository.core.support.MethodInvocationValidator.invoke(MethodInvocationValidator.java:95)     
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:220)
+        at jdk.proxy4/jdk.proxy4.$Proxy139.findActiveUserForStores(Unknown Source)
+        at com.cookunity.helpers.UsersHelper.getActiveAndroidUserForStores(UsersHelper.kt:150)
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+        at org.testng.internal.invokers.MethodInvocationHelper$1.runTestMethod(MethodInvocationHelper.java:258)
+        at org.springframework.test.context.testng.AbstractTestNGSpringContextTests.run(AbstractTestNGSpringContextTests.java:154)  
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeHookable(MethodInvocationHelper.java:272)
+        at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:656)
+        at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248)
+        at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+        at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+        at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+        at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)  
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+        at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+        at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+        at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+        ... 82 common frames omitted
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+        at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+        at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554)
+        at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+        at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+        at java.base/java.net.Socket.connect(Socket.java:633)
+        at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+        ... 85 common frames omitted
+13:09:49.624 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-END WITH FAILURE.
+13:09:49.630 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenCompletingOrderWithRegularMealsAndAddons_ThenOrderIsCreated
+13:09:49.631 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:09:49.642 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenCompletingOrderWithRegularMealsAndBundles_ThenOrderIsCreated
+13:09:49.646 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:09:49.651 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenCompletingOrderWithRegularMeals_ThenOrderIsCreated
+13:09:49.653 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:09:49.659 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenCreateOrder_ThenOrderIsCreated
+13:09:49.660 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:09:49.664 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated
+13:09:49.665 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.helpers.UsersHelper - Trying to get user from SUBSCRIPTION USERS DB WITHOUT ORDERS...
+13:09:49.667 [TestNG-test=CookUnity Tests-1] DEBUG org.hibernate.SQL - select * from Users u where u.status = 'Active'
+and email not like '%qaman%'
+and email like 'automationtest.%@cookunity.com'
+and email not in ('automationtest.052719424088@cookunity.com', 'automationtest.080213233594@cookunity.com', 'automationtest.111615102816@cookunity.com','automationtest.20230607130843@cookunity.com','automationtest.20230315151740@cookunity.com','automationtest.20230315151740@cookunity.com')
+and createdAt >= '2023-06-20'
+and NOT EXISTS (SELECT * FROM OrderRequests o WHERE u.id = o.userid and o.createdAt > (DATE(NOW()) - INTERVAL 8 DAY))
+and NOT EXISTS (SELECT * FROM Recommendations o WHERE u.id = o.userid)
+and EXISTS (SELECT * FROM SubscriptionEvents se where se.userId = u.id)
+and u.plan_id in (SELECT id FROM Plans WHERE available = 1)
+and u.plan_id not in (44,45,46,47,48,50,51,52,53,54,60,61,62,63,64,70,71,72,73,74,75,76,77,78,79,85,86,87,88,89,90,91,92,93,94,49)  
+order by RAND()
+limit 1
+13:09:49.669 [TestNG-test=CookUnity Tests-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+13:10:11.810 [TestNG-test=CookUnity Tests-1] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+        at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+        at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+        at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+        at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+        at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+        at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359)
+        at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201)
+        at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470)
+        at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+        at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100)
+        at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+        at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+        at org.hibernate.internal.NonContextualJdbcConnectionAccess.obtainConnection(NonContextualJdbcConnectionAccess.java:46)     
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.acquireConnectionIfNeeded(LogicalConnectionManagedImpl.java:113)
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.getPhysicalConnection(LogicalConnectionManagedImpl.java:143)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:54)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:153)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:183)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:155)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.lambda$list$0(JdbcSelectExecutor.java:85)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:231)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.getResultSet(DeferredResultSetAccess.java:167)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getMetaData(AbstractResultSetAccess.java:36)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getColumnCount(AbstractResultSetAccess.java:52)
+        at org.hibernate.query.results.ResultSetMappingImpl.resolve(ResultSetMappingImpl.java:193)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.resolveJdbcValuesSource(JdbcSelectExecutorStandardImpl.java:325)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.doExecuteQuery(JdbcSelectExecutorStandardImpl.java:115)   
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.executeQuery(JdbcSelectExecutorStandardImpl.java:83)      
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:76)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:65)
+        at org.hibernate.query.sql.internal.NativeSelectQueryPlanImpl.performList(NativeSelectQueryPlanImpl.java:138)
+        at org.hibernate.query.sql.internal.NativeQueryImpl.doList(NativeQueryImpl.java:623)
+        at org.hibernate.query.spi.AbstractSelectionQuery.list(AbstractSelectionQuery.java:427)
+        at org.hibernate.query.spi.AbstractSelectionQuery.getSingleResult(AbstractSelectionQuery.java:564)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.springframework.orm.jpa.SharedEntityManagerCreator$DeferredQueryInvocationHandler.invoke(SharedEntityManagerCreator.java:415)
+        at jdk.proxy4/jdk.proxy4.$Proxy171.getSingleResult(Unknown Source)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution$SingleEntityExecution.doExecute(JpaQueryExecution.java:223)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:92)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:149)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:137)
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)      
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)        
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:164)
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+        at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+        at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:135)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.repository.core.support.MethodInvocationValidator.invoke(MethodInvocationValidator.java:95)     
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:220)
+        at jdk.proxy4/jdk.proxy4.$Proxy139.findActiveUserWithoutOrders(Unknown Source)
+        at com.cookunity.helpers.UsersHelper.getActiveAndroidUserEmailWithoutOrders(UsersHelper.kt:51)
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+        at org.testng.internal.invokers.MethodInvocationHelper$1.runTestMethod(MethodInvocationHelper.java:258)
+        at org.springframework.test.context.testng.AbstractTestNGSpringContextTests.run(AbstractTestNGSpringContextTests.java:154)  
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeHookable(MethodInvocationHelper.java:272)
+        at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:656)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+        at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+        at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+        at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+        at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)  
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+        at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+        at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+        at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+        ... 82 common frames omitted
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+        at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+        at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554)
+        at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+        at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+        at java.base/java.net.Socket.connect(Socket.java:633)
+        at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+        ... 85 common frames omitted
+13:10:11.820 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.utils.Retry - Retry #1 for test: givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated, on thread: TestNG-test=CookUnity Tests-1
+13:10:11.821 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:10:11.834 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated
+13:10:11.853 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.helpers.UsersHelper - Trying to get user from SUBSCRIPTION USERS DB WITHOUT ORDERS...
+13:10:11.860 [TestNG-test=CookUnity Tests-1] DEBUG org.hibernate.SQL - select * from Users u where u.status = 'Active'
+and email not like '%qaman%'
+and email like 'automationtest.%@cookunity.com'
+and email not in ('automationtest.052719424088@cookunity.com', 'automationtest.080213233594@cookunity.com', 'automationtest.111615102816@cookunity.com','automationtest.20230607130843@cookunity.com','automationtest.20230315151740@cookunity.com','automationtest.20230315151740@cookunity.com')
+and createdAt >= '2023-06-20'
+and NOT EXISTS (SELECT * FROM OrderRequests o WHERE u.id = o.userid and o.createdAt > (DATE(NOW()) - INTERVAL 8 DAY))
+and NOT EXISTS (SELECT * FROM Recommendations o WHERE u.id = o.userid)
+and EXISTS (SELECT * FROM SubscriptionEvents se where se.userId = u.id)
+and u.plan_id in (SELECT id FROM Plans WHERE available = 1)
+and u.plan_id not in (44,45,46,47,48,50,51,52,53,54,60,61,62,63,64,70,71,72,73,74,75,76,77,78,79,85,86,87,88,89,90,91,92,93,94,49)  
+order by RAND()
+limit 1
+13:10:11.872 [TestNG-test=CookUnity Tests-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+13:10:33.918 [TestNG-test=CookUnity Tests-1] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+        at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+        at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+        at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+        at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+        at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+        at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359)
+        at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201)
+        at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470)
+        at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+        at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100)
+        at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+        at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+        at org.hibernate.internal.NonContextualJdbcConnectionAccess.obtainConnection(NonContextualJdbcConnectionAccess.java:46)     
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.acquireConnectionIfNeeded(LogicalConnectionManagedImpl.java:113)
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.getPhysicalConnection(LogicalConnectionManagedImpl.java:143)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:54)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:153)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:183)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:155)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.lambda$list$0(JdbcSelectExecutor.java:85)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:231)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.getResultSet(DeferredResultSetAccess.java:167)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getMetaData(AbstractResultSetAccess.java:36)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getColumnCount(AbstractResultSetAccess.java:52)
+        at org.hibernate.query.results.ResultSetMappingImpl.resolve(ResultSetMappingImpl.java:193)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.resolveJdbcValuesSource(JdbcSelectExecutorStandardImpl.java:325)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.doExecuteQuery(JdbcSelectExecutorStandardImpl.java:115)   
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.executeQuery(JdbcSelectExecutorStandardImpl.java:83)      
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:76)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:65)
+        at org.hibernate.query.sql.internal.NativeSelectQueryPlanImpl.performList(NativeSelectQueryPlanImpl.java:138)
+        at org.hibernate.query.sql.internal.NativeQueryImpl.doList(NativeQueryImpl.java:623)
+        at org.hibernate.query.spi.AbstractSelectionQuery.list(AbstractSelectionQuery.java:427)
+        at org.hibernate.query.spi.AbstractSelectionQuery.getSingleResult(AbstractSelectionQuery.java:564)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.springframework.orm.jpa.SharedEntityManagerCreator$DeferredQueryInvocationHandler.invoke(SharedEntityManagerCreator.java:415)
+        at jdk.proxy4/jdk.proxy4.$Proxy171.getSingleResult(Unknown Source)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution$SingleEntityExecution.doExecute(JpaQueryExecution.java:223)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:92)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:149)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:137)
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)      
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)        
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:164)
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+        at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+        at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:135)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.repository.core.support.MethodInvocationValidator.invoke(MethodInvocationValidator.java:95)     
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:220)
+        at jdk.proxy4/jdk.proxy4.$Proxy139.findActiveUserWithoutOrders(Unknown Source)
+        at com.cookunity.helpers.UsersHelper.getActiveAndroidUserEmailWithoutOrders(UsersHelper.kt:51)
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+        at org.testng.internal.invokers.MethodInvocationHelper$1.runTestMethod(MethodInvocationHelper.java:258)
+        at org.springframework.test.context.testng.AbstractTestNGSpringContextTests.run(AbstractTestNGSpringContextTests.java:154)  
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeHookable(MethodInvocationHelper.java:272)
+        at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:656)
+        at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248)
+        at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+        at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+        at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+        at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)  
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+        at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+        at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+        at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+        ... 82 common frames omitted
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+        at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+        at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554)
+        at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+        at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+        at java.base/java.net.Socket.connect(Socket.java:633)
+        at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+        ... 85 common frames omitted
+13:10:33.928 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-END WITH FAILURE.
+13:10:33.944 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenAddingRemovingMealsFromSwimlanes_ThenCounterIsUpdated
+13:10:33.946 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:10:33.950 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenAddingRemovingMeals_ThenCounterIsUpdated
+13:10:33.962 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:10:33.966 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedWithUser_WhenClickingOnMealCard_MealCardPageIsOpened
+13:10:33.968 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:10:33.973 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect
+13:10:33.981 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.helpers.UsersHelper - Trying to get user from SUBSCRIPTION USERS DB WITHOUT ORDERS...
+13:10:33.984 [TestNG-test=CookUnity Tests-1] DEBUG org.hibernate.SQL -
+    SELECT u.* FROM Users u
+    INNER JOIN Recommendations r ON u.id = r.userid
+    WHERE u.status = 'Active'
+    AND u.email NOT LIKE '%qaman%'
+    AND u.email LIKE 'automationtest.%@cookunity.com'
+    AND u.email NOT IN ('automationtest.052719424088@cookunity.com', 'automationtest.080213233594@cookunity.com', 'automationtest.111615102816@cookunity.com','automationtest.20230607130843@cookunity.com','automationtest.20230315151740@cookunity.com','automationtest.20230315151740@cookunity.com')
+    AND u.createdAt >= '2023-06-20'
+    AND EXISTS (SELECT * FROM SubscriptionEvents se where se.userId = u.id)
+    AND r.createdAt BETWEEN NOW() - INTERVAL 1 DAY AND NOW() + INTERVAL 1 DAY
+    AND u.plan_id NOT IN (44,45,46,47,48,50,51,52,53,54,60,61,62,63,64,70,71,72,73,74,75,76,77,78,79,85,86,87,88,89,90,91,92,93,94, 49)
+    ORDER BY r.date DESC
+    LIMIT 1
+
+13:10:33.986 [TestNG-test=CookUnity Tests-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+13:10:56.126 [TestNG-test=CookUnity Tests-1] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+        at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+        at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+        at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+        at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+        at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+        at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359)
+        at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201)
+        at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470)
+        at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+        at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100)
+        at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+        at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+        at org.hibernate.internal.NonContextualJdbcConnectionAccess.obtainConnection(NonContextualJdbcConnectionAccess.java:46)     
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.acquireConnectionIfNeeded(LogicalConnectionManagedImpl.java:113)
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.getPhysicalConnection(LogicalConnectionManagedImpl.java:143)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:54)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:153)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:183)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:155)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.lambda$list$0(JdbcSelectExecutor.java:85)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:231)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.getResultSet(DeferredResultSetAccess.java:167)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getMetaData(AbstractResultSetAccess.java:36)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getColumnCount(AbstractResultSetAccess.java:52)
+        at org.hibernate.query.results.ResultSetMappingImpl.resolve(ResultSetMappingImpl.java:193)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.resolveJdbcValuesSource(JdbcSelectExecutorStandardImpl.java:325)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.doExecuteQuery(JdbcSelectExecutorStandardImpl.java:115)   
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.executeQuery(JdbcSelectExecutorStandardImpl.java:83)      
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:76)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:65)
+        at org.hibernate.query.sql.internal.NativeSelectQueryPlanImpl.performList(NativeSelectQueryPlanImpl.java:138)
+        at org.hibernate.query.sql.internal.NativeQueryImpl.doList(NativeQueryImpl.java:623)
+        at org.hibernate.query.spi.AbstractSelectionQuery.list(AbstractSelectionQuery.java:427)
+        at org.hibernate.query.spi.AbstractSelectionQuery.getSingleResult(AbstractSelectionQuery.java:564)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.springframework.orm.jpa.SharedEntityManagerCreator$DeferredQueryInvocationHandler.invoke(SharedEntityManagerCreator.java:415)
+        at jdk.proxy4/jdk.proxy4.$Proxy171.getSingleResult(Unknown Source)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution$SingleEntityExecution.doExecute(JpaQueryExecution.java:223)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:92)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:149)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:137)
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)      
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)        
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:164)
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+        at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+        at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:135)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.repository.core.support.MethodInvocationValidator.invoke(MethodInvocationValidator.java:95)     
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:220)
+        at jdk.proxy4/jdk.proxy4.$Proxy139.findActiveUserWithRecommendationOrder(Unknown Source)
+        at com.cookunity.helpers.UsersHelper.getActiveUserEmailWithRecommendationOrder(UsersHelper.kt:69)
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+        at org.testng.internal.invokers.MethodInvocationHelper$1.runTestMethod(MethodInvocationHelper.java:258)
+        at org.springframework.test.context.testng.AbstractTestNGSpringContextTests.run(AbstractTestNGSpringContextTests.java:154)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeHookable(MethodInvocationHelper.java:272)
+        at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:656)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+        at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+        at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+        at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+        at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)  
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+        at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+        at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+        at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+        ... 82 common frames omitted
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+        at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+        at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554)
+        at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+        at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+        at java.base/java.net.Socket.connect(Socket.java:633)
+        at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+        ... 85 common frames omitted
+13:10:56.126 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.utils.Retry - Retry #1 for test: givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect, on thread: TestNG-test=CookUnity Tests-1
+13:10:56.126 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-SKIPPED.
+13:10:56.143 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-START >> givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect
+13:10:56.151 [TestNG-test=CookUnity Tests-1] INFO  com.cookunity.helpers.UsersHelper - Trying to get user from SUBSCRIPTION USERS DB WITHOUT ORDERS...
+13:10:56.153 [TestNG-test=CookUnity Tests-1] DEBUG org.hibernate.SQL - 
+    SELECT u.* FROM Users u
+    INNER JOIN Recommendations r ON u.id = r.userid
+    WHERE u.status = 'Active'
+    AND u.email NOT LIKE '%qaman%'
+    AND u.email LIKE 'automationtest.%@cookunity.com'
+    AND u.email NOT IN ('automationtest.052719424088@cookunity.com', 'automationtest.080213233594@cookunity.com', 'automationtest.111615102816@cookunity.com','automationtest.20230607130843@cookunity.com','automationtest.20230315151740@cookunity.com','automationtest.20230315151740@cookunity.com')
+    AND u.createdAt >= '2023-06-20'
+    AND EXISTS (SELECT * FROM SubscriptionEvents se where se.userId = u.id)
+    AND r.createdAt BETWEEN NOW() - INTERVAL 1 DAY AND NOW() + INTERVAL 1 DAY
+    AND u.plan_id NOT IN (44,45,46,47,48,50,51,52,53,54,60,61,62,63,64,70,71,72,73,74,75,76,77,78,79,85,86,87,88,89,90,91,92,93,94, 49)
+    ORDER BY r.date DESC
+    LIMIT 1
+
+13:10:56.153 [TestNG-test=CookUnity Tests-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+13:11:18.229 [TestNG-test=CookUnity Tests-1] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+        at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+        at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+        at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+        at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+        at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+        at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359)
+        at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201)
+        at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470)
+        at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+        at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100)
+        at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+        at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+        at org.hibernate.internal.NonContextualJdbcConnectionAccess.obtainConnection(NonContextualJdbcConnectionAccess.java:46)     
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.acquireConnectionIfNeeded(LogicalConnectionManagedImpl.java:113)
+        at org.hibernate.resource.jdbc.internal.LogicalConnectionManagedImpl.getPhysicalConnection(LogicalConnectionManagedImpl.java:143)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:54)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:153)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:183)
+        at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:155)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.lambda$list$0(JdbcSelectExecutor.java:85)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:231)
+        at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.getResultSet(DeferredResultSetAccess.java:167)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getMetaData(AbstractResultSetAccess.java:36)
+        at org.hibernate.sql.results.jdbc.internal.AbstractResultSetAccess.getColumnCount(AbstractResultSetAccess.java:52)
+        at org.hibernate.query.results.ResultSetMappingImpl.resolve(ResultSetMappingImpl.java:193)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.resolveJdbcValuesSource(JdbcSelectExecutorStandardImpl.java:325)
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.doExecuteQuery(JdbcSelectExecutorStandardImpl.java:115)   
+        at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.executeQuery(JdbcSelectExecutorStandardImpl.java:83)      
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:76)
+        at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:65)
+        at org.hibernate.query.sql.internal.NativeSelectQueryPlanImpl.performList(NativeSelectQueryPlanImpl.java:138)
+        at org.hibernate.query.sql.internal.NativeQueryImpl.doList(NativeQueryImpl.java:623)
+        at org.hibernate.query.spi.AbstractSelectionQuery.list(AbstractSelectionQuery.java:427)
+        at org.hibernate.query.spi.AbstractSelectionQuery.getSingleResult(AbstractSelectionQuery.java:564)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.springframework.orm.jpa.SharedEntityManagerCreator$DeferredQueryInvocationHandler.invoke(SharedEntityManagerCreator.java:415)
+        at jdk.proxy4/jdk.proxy4.$Proxy171.getSingleResult(Unknown Source)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution$SingleEntityExecution.doExecute(JpaQueryExecution.java:223)
+        at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:92)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:149)
+        at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:137)
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)      
+        at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)        
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:164)
+        at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+        at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+        at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:135)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.data.repository.core.support.MethodInvocationValidator.invoke(MethodInvocationValidator.java:95)     
+        at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+        at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:220)
+        at jdk.proxy4/jdk.proxy4.$Proxy139.findActiveUserWithRecommendationOrder(Unknown Source)
+        at com.cookunity.helpers.UsersHelper.getActiveUserEmailWithRecommendationOrder(UsersHelper.kt:69)
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+        at org.testng.internal.invokers.MethodInvocationHelper$1.runTestMethod(MethodInvocationHelper.java:258)
+        at org.springframework.test.context.testng.AbstractTestNGSpringContextTests.run(AbstractTestNGSpringContextTests.java:154)
+        at org.testng.internal.invokers.MethodInvocationHelper.invokeHookable(MethodInvocationHelper.java:272)
+        at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:656)
+        at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:248)
+        at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+        at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+        at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+        at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+        at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+        at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)  
+        at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+        at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+        at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+        at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+        at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+        at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+        at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+        ... 82 common frames omitted
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+        at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+        at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554)
+        at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+        at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+        at java.base/java.net.Socket.connect(Socket.java:633)
+        at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+        at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+        ... 85 common frames omitted
+13:11:18.241 [TestNG-test=CookUnity Tests-1] INFO  c.cookunity.utils.BaseHTMLReporter - TEST-END WITH FAILURE.
+13:11:18.389 [main] INFO  c.cookunity.utils.BaseHTMLReporter - SUITE-END.
+13:11:18.809 [main] INFO  com.cookunity.core.TestBase - Suite execution FINISHED.
+[ERROR] Tests run: 48, Failures: 29, Errors: 0, Skipped: 19, Time elapsed: 269.093 s <<< FAILURE! - in TestSuite
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.AccountTest)  Time elapsed: 0.012 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] givenImLoggedWithUser_WhenChangingPlanAndPlacingAnOrder_ThenCartCounterIsUpdated(com.cookunity.frontend.mobile.android.AccountTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.IllegalArgumentException: users.json not found
+        at com.cookunity.frontend.mobile.android.AccountTest.getActiveAndroidUserEmailWithoutOrders(AccountTest.kt:79)
+        at com.cookunity.frontend.mobile.android.AccountTest.givenImLoggedWithUser_WhenChangingPlanAndPlacingAnOrder_ThenCartCounterIsUpdated(AccountTest.kt:28)
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.AccountTest)  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 22.412 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 22.073 s  <<< FAILURE!
+org.springframework.dao.DataAccessResourceFailureException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(CartTest.kt:65)
+Caused by: org.hibernate.exception.JDBCConnectionException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(CartTest.kt:65)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(CartTest.kt:65)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(CartTest.kt:65)
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(CartTest.kt:65)
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 22.083 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.CartTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 22.127 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 22.094 s  <<< FAILURE!
+org.springframework.dao.DataAccessResourceFailureException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+Caused by: org.hibernate.exception.JDBCConnectionException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(E2eTest.kt:156)
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 22.098 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.E2eTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 22.161 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 22.076 s  <<< FAILURE!
+org.springframework.dao.DataAccessResourceFailureException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+Caused by: org.hibernate.exception.JDBCConnectionException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(MealsTest.kt:43)
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 22.083 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.MealsTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.OrdersTest)  Time elapsed: 22.145 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[ERROR] givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(com.cookunity.frontend.mobile.android.OrdersTest)  Time elapsed: 22.096 s  <<< FAILURE!
+org.springframework.dao.DataAccessResourceFailureException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+Caused by: org.hibernate.exception.JDBCConnectionException:
+Unable to acquire JDBC Connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException:
+Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.    
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+Caused by: java.net.ConnectException: Connection timed out: no further information
+        at com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(OrdersTest.kt:19)
+
+[ERROR] tearDown(com.cookunity.frontend.mobile.android.OrdersTest)  Time elapsed: 22.105 s  <<< FAILURE!
+java.lang.NullPointerException
+
+[INFO]
+[INFO] Results:
+[INFO]
+[ERROR] Failures:
+[ERROR] com.cookunity.frontend.mobile.android.AccountTest.givenImLoggedWithUser_WhenChangingPlanAndPlacingAnOrder_ThenCartCounterIsUpdated(com.cookunity.frontend.mobile.android.AccountTest)
+[INFO]   Run 1: PASS
+[ERROR]   Run 2: AccountTest>AbstractTestNGSpringContextTests.run:154->givenImLoggedWithUser_WhenChangingPlanAndPlacingAnOrder_ThenCartCounterIsUpdated:28->getActiveAndroidUserEmailWithoutOrders:79 IllegalArgument
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.AccountTest.tearDown(com.cookunity.frontend.mobile.android.AccountTest)
+[ERROR]   Run 1: AccountTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 2: AccountTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.CartTest.givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated(com.cookunity.frontend.mobile.android.CartTest)
+[INFO]   Run 1: PASS
+[ERROR]   Run 2: CartTest>AbstractTestNGSpringContextTests.run:154->givenImLoggedWithUser_WhenAddingRegularAndPremiumMeals_ThenCartCounterIsUpdated:65 » DataAccessResourceFailure
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.CartTest.tearDown(com.cookunity.frontend.mobile.android.CartTest)
+[ERROR]   Run 1: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 2: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 3: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 4: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 5: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 6: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 7: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 8: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 9: CartTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.E2eTest.givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated(com.cookunity.frontend.mobile.android.E2eTest)
+[INFO]   Run 1: PASS
+[ERROR]   Run 2: E2eTest>AbstractTestNGSpringContextTests.run:154->givenImLoggedWithUser_WhenCompletingOrderWithRegularAndPremiumMeals_ThenOrderIsCreated:156 » DataAccessResourceFailure
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.E2eTest.tearDown(com.cookunity.frontend.mobile.android.E2eTest)
+[ERROR]   Run 1: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 2: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 3: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 4: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 5: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 6: E2eTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.MealsTest.givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated(com.cookunity.frontend.mobile.android.MealsTest)
+[INFO]   Run 1: PASS
+[ERROR]   Run 2: MealsTest>AbstractTestNGSpringContextTests.run:154->givenImLoggedWithUser_WhenAddingRemovingMealsFromCart_ThenMenuCounterIsUpdated:43 » DataAccessResourceFailure
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.MealsTest.tearDown(com.cookunity.frontend.mobile.android.MealsTest)
+[ERROR]   Run 1: MealsTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 2: MealsTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 3: MealsTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 4: MealsTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 5: MealsTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.OrdersTest.givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect(com.cookunity.frontend.mobile.android.OrdersTest)
+[INFO]   Run 1: PASS
+[ERROR]   Run 2: OrdersTest>AbstractTestNGSpringContextTests.run:154->givenImLoggedIn_WhenReviewingRecommendationOrderInfoInOrdersPage_ThenInfoIsCorrect:19 » DataAccessResourceFailure
+[INFO]
+[ERROR] com.cookunity.frontend.mobile.android.OrdersTest.tearDown(com.cookunity.frontend.mobile.android.OrdersTest)
+[ERROR]   Run 1: OrdersTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[ERROR]   Run 2: OrdersTest>TestBaseNativeMobile.tearDown:158 » NullPointer
+[INFO] 
+[INFO]
+[ERROR] Tests run: 24, Failures: 10, Errors: 0, Skipped: 14
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:48 min
+[INFO] Finished at: 2025-05-27T13:11:19+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project cookunity-automation: There are test failures.
+[ERROR]
+[ERROR] Please refer to D:\Cookunity\automation-framework\automation-framework\target\surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR]
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+13:11:19.280 [SpringContextShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+13:11:19.282 [SpringContextShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+13:11:19.283 [SpringContextShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+13:11:19.284 [SpringContextShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+13:11:19.284 [SpringContextShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+PS D:\Cookunity\automation-framework\automation-framework> 

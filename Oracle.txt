@@ -1,0 +1,57 @@
+Oracle
+
+
+Chain link
+2 Architecture
+   on chain component - reputation ,order matching ,aggregation contract
+   on chain work flow - oracle selection,data reporting,result aggregation.
+
+offchain Architecture
+      chain link core -  blockchain, scheduling, and balancing work and HTTP requests, JSON parsing, and conversion
+     external adapter -custom subtasks can bedefined by creating adapters,REst API
+
+3 Security
+ Req = (Src q),target data source Src, a time or range of times , and a query
+ q
+
+4 Decentralization approach
+ Distribution of data sources - A = agg(a1 a2,...ak, and aggregate them into ak) k\2
+ Distribution of oracle 
+        Initial solution: In-contract aggregation.
+              conceptual simplicity,trustworthiness,flexibility
+         Medium-term strategy: Off-chain aggregation.
+Use of trustedhardware
+
+
+5 Chain link security services
+
+     four key security services: 
+        a Validation System -  availability and correctness statistics for oracles will be visible on-chain. Users / developers will thus be able to view them in real time through an appropriate front end, such as a Dapp in Ethereum or an equivalent application for a permissioned blockchain
+        a Reputation System - The Reputation System proposed for ChainLink would record and publish user ratingsof oracle providers and nodes, offering a means for users to evaluate oracle performance holistically
+        a Certification Service -  ChainLink may also include an additional mechanism called a Certification Service. Its goal is to prevent and/or remediate rare but catastrophicevents, specifically en block cheating in the form of Sybil and mirroring attacks
+        a Contract-Upgrade Service -   if vulnerabilities are discovered, the Contract-Upgrade Service
+ would simply make a new set of supporting oracle contracts available in ChainLink
+
+6 Long Term Technical Stability
+  Confidentiality
+        Byzantine faults (for f < n2 in our simple aggregation protocol).
+  Confidentality-preserving oracles via SGX.
+         Enclaving without human interaction
+7 Existing Oracle Solutions
+        oracle services today are centralized oracle providers
+
+                                    OFF CHAIN AGGREGATION
+1. Schnorr signatures  
+     OCA Protocol - DistOracle and RewardOracles
+     Proof Sketch -
+        The protocol OCA will never reward a freeloading node
+         OCA will always result in a valid signature = Sigsk[A] eventually being sent to CHAINLINK-SC.
+        Any valid signature Sigsk[A] received by CHAINLINK-SC in oca will be on a valid value A.
+    Discussion - 
+          need to use wait for pament to be success other wise show failure
+          OCA aims to minimize on-chain communication and ideally involves just one on-chain message,
+          distribution of shares of sk can be performed and updates for adding new node and depart the old node done.
+2 SGX Trust Assumption
+         EPID keys
+
+

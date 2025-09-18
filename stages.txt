@@ -1,0 +1,52 @@
+stages:
+  - test
+
+variables:
+  JMETER_IMAGE: justb4/jmeter:latest # Docker image with JMeter pre-installed
+
+jmeter-test:
+  stage: test
+  image: $JMETER_IMAGE
+  script:
+    # Ensure pipeline fails on any command failure
+    - set -e
+    
+    # Step 1: Define JMeter Test Parameters
+    - export JMETER_SCRIPT_PATH="test-plan.jmx"
+    - export REPORT_OUTPUT_DIR="jmeter-report"
+
+    # Step 2: Run JMeter Test Plan with memory allocation (adjust as needed)
+    - mkdir -p $REPORT_OUTPUT_DIR
+    - jmeter -n -t $JMETER_SCRIPT_PATH -l $REPORT_OUTPUT_DIR/results.jtl -e -o $REPORT_OUTPUT_DIR/html -Xms512m -Xmx2g
+
+    # Step 3: Archive Test Results
+  artifacts:
+    paths:
+      - jmeter-report/
+    expire_in: 1 week
+
+
+
+stages:
+  - test
+
+variables:
+  JMETER_IMAGE: justb4/jmeter:latest # Docker image with JMeter pre-installed
+
+jmeter-test:
+  stage: test
+  image: $JMETER_IMAGE
+  script:
+    # Step 1: Define JMeter Test Parameters
+    - export JMETER_SCRIPT_PATH="test-plan.jmx"
+    - export REPORT_OUTPUT_DIR="jmeter-report"
+
+    # Step 2: Run JMeter Test Plan
+    - mkdir -p $REPORT_OUTPUT_DIR
+    - jmeter -n -t $JMETER_SCRIPT_PATH -l $REPORT_OUTPUT_DIR/results.jtl -e -o $REPORT_OUTPUT_DIR/html
+
+    # Step 3: Archive Test Results
+  artifacts:
+    paths:
+      - jmeter-report/
+    expire_in: 1 week

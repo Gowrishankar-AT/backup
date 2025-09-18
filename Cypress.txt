@@ -1,0 +1,53 @@
+Cypress
+
+npm install --g yarn
+yarn install
+payment nws > cypress.config > security is off can be turned on
+core test only in sub folder runs core folder new not run 
+yarn workspace core run cypress
+datas from app>data
+global inside mocks
+constant > integerations static data
+helpers - reoraganized global
+client > depencies static data
+cypress some object not able to identify after restructure the folder may or maynot work.
+git lab pipelines
+Run Env -
+run tds  - newly added
+sub feature file - sub folder under test
+
+Pipelines error check - syntax error, lint
+  cypress wait it will give warning later it will be changed need to explain
+file size over 750 lines now warning later  failure (Data and mocks, specs exception)   runs on every merge request
+one testcase run for 5 min 
+one file run for 15 min
+spec file max size 750 warning next time error new spec file needed
+
+
+scheduled pipelines still there every night itrun before retail teams come online
+
+under jobs we can run like in GitHub actions
+
+custom parallel to run parallel execution
+
+git lab doesn't provide numbers allocation apparently 6
+
+
+
+
+build acceptance > smoke > sanity > regression > report
+
+reg jobs if fail in middle is it goes till end hope it does (Test failure it continues but others dont know)
+
+result checking will be same
+
+after cutoff time any pending move it manually
+
+import anything for POM  constant > integerations
+ app sign gone to app > data
+
+Purgatory level is still there Test level
+
+dash is present instead of dark regression never picked up in spec file orchestrators or schedulers will not pick up
+
+all config rely on support.ts  which is in main

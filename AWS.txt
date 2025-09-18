@@ -1,0 +1,35 @@
+AWS
+
+ Database - 3  as of now
+EC 2 - running
+
+
+Amazon ECS elastic container service used for containers like docker
+with the help of tag and branch it is deployed to ec2
+
+main = dev
+uat = uat 
+prod = prod
+
+
+login component.html line n0 45
+
+financepro.service.ts   line no 333   Poseidon
+line no 298
+         294
+         100
+
+
+
+client_carry.lending_steps
+
+client_carry.fleet_steps
+
+
+           30   30   remainingscripts+CICd
+Following 1000,1000,1500
+
+20 days + 5 days
+
+purchase order 
+will share an  invoice 

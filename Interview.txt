@@ -1,0 +1,108 @@
+1. self intro
+
+Hello,
+
+I'm Gowri shankar, an experienced professional with a total of 5 years in the IT industry. I began my journey with a year dedicated to Developement, where I honed my skills in developing Software Products. Transitioning to automation testing for the past 4 years, I have contributed significantly to ensuring the quality and reliability of software products through meticulous testing methodologies and automation frameworks.I have been preparing myself for the SDET role so it is essential for me gain knowledge on both development and Testing.
+
+My expertise lies in leveraging automation tools such as Selenium & Playwright, designing robust test cases, and collaborating closely with development teams to deliver high-quality software solutions. I thrive in dynamic environments where innovation and continuous improvement are encouraged, aiming always to exceed expectations and contribute to the success of projects.
+
+I look forward to discussing how my skills and experience can benefit your team.
+
+Thank you.
+
+2. Rest assured - 
+3. Correlation -
+4. handling dynamic value -
+5. no such element -
+6. j meter - master and slave -
+7. maven -
+8. Pom -
+9. Cucumber -
+10. Hooks -
+
+
+oops - inheritance,polymorphism,overriding - run time polymorphism
+,overloading - compile time polymorphism,interface,abstract,encapsulation,association,aggregation,composition
+
+Interface - webdriver,webelement,screenshot,javascript executor,option,expected condition
+
+navigate vs get - navigate use addition forward,back and refresh . returns Navigate,return void doesn't have specific and opens or refresh window
+
+selenium why used - cross browser compatability,languagesupport,opensource,robust ecosystem,support mutiple ecosystem,integerate with cicd pipeline , industry standard,flexibility,extensibility
+
+dropdown - for static use select , for dynamic  used wait to load and select 
+
+exception - no such element, element not visible , element not interactable,stale element reference,Timeout ,no such window,webdriver exception
+
+session not created - his exception occurs when a new session could not be successfully created. It might happen due to problems with the WebDriver initialization, such as incompatible browser versions or incorrect WebDriver binaries.
+
+Session not found exception - This exception indicates that the session could not be found or has been terminated unexpectedly. It can occur if the WebDriver loses connection to the browser or if the browser itself crashes.
+
+NoSuchSessionException: This exception is thrown when a command is sent to the WebDriver but the session has already been closed or is not active. This can happen if you attempt to interact with a browser instance that has already been closed or if the session times out.
+
+WebDriverException: This is a general exception that can be thrown for various WebDriver-related issues. It can encompass a wide range of errors related to the WebDriver session, such as network failures, browser crashes, or unexpected JavaScript errors.
+
+alert, stale exception - alert switch to accept,dismiss,gettext . stale element means elements become stale due to navigation or not accessible need to reinitialize the page.
+
+components -grid ,seleniumwebdriver, selenium ide, selenium rc
+
+Jenkins - Jenkins allows developers to integrate changes more frequently and efficiently by automating the process of testing and deployment.node
+
+Selenium rc vs webdriver - WebDriver directly interacts with the browser,WebDriver tends to be faster and more stable,WebDriver supports a wider range of browsers and versions ,WebDriver provides more flexibility in terms of programming languages,Selenium RC was the first tool in the Selenium suite,Selenium RC required starting a server,Since it relied on injecting JavaScript into the browser
+
+POM - Page object model - 
+
+POM - Project Object Model- Suite>Test>class>meathod
+    - dependency,plugin
+
+Cucumber -BDD testing using given when then,runner class , before and after hook
+
+listeners - active, passive, empathetic, critical
+
+screenshot - getScreenshotAs(OutputType.FILE),FileUtils.copyFile(screenshotFile, new File("screenshot.png"));
+
+getWindowHandle - This method is used to retrieve the handle of the current browser window or tab that WebDriver is currently controlling.
+
+getWindowHandles - This method is used to retrieve all the handles of currently open browser windows or tabs that WebDriver is controlling.
+
+driver.close - close current window
+
+driver.quit - close all windows in the browser
+
+return type of dataprovider - object
+
+can we create object interface in java -In Java, you cannot instantiate an object directly from an interface
+
+Heirachy of locators - Id, name , clasname , tagname , xpath , css selector , linktext ,partial link text
+
+default capacity of array list is 10
+
+refresh - driver.get(Current url),navigate.refresh,driver.sendKeys(F5)
+
+BDD - feature file - gherkin - given-prerequiste when-Action then-Expected result, Step definition , Testrunner file
+ 
+webdriver     driver    = new chromedriver ();
+(Interface)   object ref name             (class)
+
+Super interface of webdriver is search context
+
+illegal state exception - set property of driver is not mentioned
+
+if no testcase - exploratory testing , some knowledge - adobe testing
+
+Bug  - deviation from customer requirement
+
+Defect - Functionaity is wrong
+
+Error - code is wrong or human error
+
+UFD - User-Defined Function,Universal Function Driver, Uninterruptible File Download
+
+Scenario outline - keyword examples
+
+Java Inheritence - upcasting - safe , Downcasting -unsafe
+
+POJO - getters , setters
+
+Testng order of execution - @BeforeSuite.@BeforeTest.@BeforeClass.@BeforeMethod.@Test.@AfterMethod.@AfterClass.@AfterTest. 
+

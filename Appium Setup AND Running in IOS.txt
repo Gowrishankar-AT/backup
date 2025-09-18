@@ -1,0 +1,24 @@
+Appium Setup AND Running in IOS
+Path setup 
+java path
+maven path
+brew install
+node path
+npm ,nvm , 
+Appium path
+
+Android Working
+In script need to add path to the main.js
+Android Home  path setup
+Android studio sdk path setup
+Appium terminal on 
+manually on device on check in  new terminal
+run as test ng
+
+
+Ios Working 
+In script need to add path to main.js
+Appium terminal on   (appium)
+list of  devices  (xcrum simctl list devices )
+Insecure web view  (appium --allow-insecure=webview)
+run as testng

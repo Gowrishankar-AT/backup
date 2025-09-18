@@ -1,0 +1,24 @@
+Bit bucket Pipeline
+
+settings -> Pipeline settings -> enable pipeline
+create a yaml file and integerate with required settings
+make changes in the file inside the project src/main/java/com/anhtester/driver/BrowserFactory.java
+
+options.addArguments("--no-sandbox");  // Disable sandboxing (required in Docker)
+        options.addArguments("--disable-dev-shm-usage");(To run inside the docker)
+
+Run them in pipelines 
+
+For self hosted runner 
+
+Under pipelines select the runners
+add a new runner for specific repository or entire workspace 
+follow the instructions while creating the runners
+install the runner with power shell command given in the front
+Unzip the runner with power shell command 
+Start the runner with the power shell and  Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force;  command
+
+
+ref video: https://www.youtube.com/watch?v=6uTZTWkkb1Q
+           https://www.youtube.com/watch?v=wJv3ZGwxQPQ
+

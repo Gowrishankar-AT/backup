@@ -1,0 +1,41 @@
+Hi Greetings!
+
+
+
+I am Gowri shankar, applying from Thinktime Technology (www.thinktime.in) as a freelancer.
+I have 5 years of experience in manual and automation testing.
+
+
+
+Automation Testing Tool: Selenium Web Driver, Rest Assured, MongoDB driver automations, JSCH server automations,Playwright.
+Performance Testing Tool: JMeter
+Mobile Testing Tool: Appium, Kotlin, Swift/SwiftUI
+API Testing Tool: Postman, Insomnia, CURL, and Swagger
+IDE: Eclipse, IntelliJ, Visual Studio Code
+Test Frameworks: Behavior-driven development—Cucumber, Data-driven testing—Excel, TestNG, JUnit
+Database: PostgreSQL, MongoDB, MySQL
+Design Pattern: Page Object Model
+Build Tools: Maven , React.js , Next.js
+Operating Systems: Windows, Linux
+Test Management Tools: Jira, HP ALM, Bugzilla, Zephyr
+Version Control: Git, Github, Gitlab
+CI/CD: Jenkins, GitHub Actions
+Programming Languages: Java, C#, PHP, and Laravel (PHP Framework),JavaScript , Typescript
+
+
+
+Advantages if you hire me:
+-- No advance payments.
+-- My agency provides proper asserts and secure workspace for all our employees.
+-- Full-time workers (no experts will be deployed on two projects).
+-- All experts will be governed by a 15+ years of experienced QA Architects.
+-- Backups for all resources and strict leave policies
+
+
+
+Also, there are other candidates from our agency who have good automation skills and can cater to your request within your budget.
+
+
+
+Thanks,
+Gowri shankar

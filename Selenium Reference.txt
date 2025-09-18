@@ -1,0 +1,6 @@
+Array -static
+Arraylist -Dynamic,class,
+List - ordered,allow duplicate,can edit,[],interface,
+Set - unordered,not allow duplicate,can add or remove but can`t edit value,{}
+
+

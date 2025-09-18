@@ -1,0 +1,19 @@
+Steps to run Python Script
+1.Download the Zip file attached with the Email.
+2.Install the editor  Visual studio code.
+3.Download &Install the Python from the given link "https://www.python.org/downloads/" for your system specifications.
+4.Unzip the zip file and open it in the editor .
+5.Open the name.py file present in the scripts folder and open the new terminal run the following code "pip install pandas pyyaml".
+6.After successful installation,You will see the run button present at the top of the Editor Click it.
+7.The script runs without error.
+8.The Zip consist of Consist of five folder Linked with each other.
+9.The Input folder consist of the csv file which have the input data.
+10.Output folder consist of the Filtered data.
+11.Logs folder consist of the logs and errors during execution.
+12.Config folder consist of the file paths in json format.
+13.Scripts folder consist of the Python script.
+14.Once you are in the Pyhton script then only the run button is accessible.
+
+
+
+
